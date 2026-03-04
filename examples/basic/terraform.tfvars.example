@@ -1,0 +1,19 @@
+# Copie este arquivo para terraform.tfvars e preencha com suas credenciais
+
+# Configurações do Provider
+aws_region            = "us-east-2"
+aws_access_key_id     = "SUA_ACCESS_KEY_ID"
+aws_secret_access_key = "SUA_SECRET_ACCESS_KEY"
+
+# Configurações de EC2
+instance_type = "t3.micro"
+instance_name = "ubuntu-vm-terraform"
+key_name      = "terraform-ubuntu-key"
+user_data_file = "../../docs/docker.sh"
+
+# Tags adicionais (opcional)
+# tags = {
+#   Environment = "dev"
+#   Project     = "terraform-vm"
+# }
+
